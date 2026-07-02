@@ -1,0 +1,7 @@
+streamlit
+torch
+torchvision
+pillow
+pandas
+fpdf2
+plotly
